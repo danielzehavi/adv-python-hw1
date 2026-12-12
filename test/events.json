@@ -1,0 +1,9 @@
+[
+  {"Foe": "Privateer", "Power": 5, "Damage": 5},
+  {"Special": "SolarEclipse"},
+  {"Foe": "Mutineer", "Power": 12, "Damage": 25},
+  {"Foe": "Privateer", "Power": 8, "Damage": 10},
+  {"Special": "CosmicTide"},
+  {"Foe": "Lord of the seas", "Power": 15, "Damage": 35},
+  {"Foe": "Lord of the seas", "Power": 40, "Damage": 60}
+]

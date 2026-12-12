@@ -1,0 +1,15 @@
+"I am reading through HW1-object-system-impl.pdf and the starter files in HW1.zip for Assignment 1 in Advanced Programming in Python. Could you help me map out the required interfaces (Game, Player, Event), key edge cases in the game rules and JSON validation, how get_rand() and src/utilities.py fit in, and a logical order to tackle the implementation?"
+
+"Keep track of the prompts used in this session so they can be collected in the ai/ folder for submission, and provide a clean prompt for each step/response."
+
+"I am working on this assignment in a pair and want to split the work cleanly so both of us touch core parts of the system with minimal back-and-forth while understanding the full design. What would be a good module-level division of responsibilities?"
+
+"I am implementing src/player.py and src/event.py now, and I want to make sure I apply OOP polymorphism properly instead of repeating if/elif checks on player skills and event types. Can you show me how to structure the abstract base classes, method signatures, and English docstrings/type hints to match the game rules and code-writing-conventions.pdf?"
+
+"Next, I am working on src/loaders.py to parse and validate events.json and players.json before the game starts. I want to make sure I don't miss subtle edge cases like booleans vs. integers, exact JSON keys, player name constraints, or Voodoo Mage rules—could you guide me through structuring this validation cleanly according to code-writing-conventions.pdf?"
+
+"I noticed a mismatch in how I am calling the message helper functions in src/utilities.py from src/event.py—specifically whether they expect the Player object or the player's name string. Can you review my player.py, event.py, and loaders.py implementations against utilities.py and the coding conventions, and point out what I need to fix before handing my part over to my partner?"
+
+"I updated my files (player.py, event.py, loaders.py) based on the review. What specific edge cases and coding-convention details should I test to verify my modules work properly before my partner builds Game on top of them?"
+
+"I want to write a unittest suite  to verify my Player, Event, and loaders modules on edge cases like the 0.1 luck boundary, stat clamping, Pirate close-range wear, dying on a winning fight, clamped special event deltas, and malformed JSON files. Can you help me put together test cases covering these scenarios?"
