@@ -1,0 +1,7 @@
+"I am working on Assignment 1 in Advanced Programming in Python with my partner, who already implemented src/player.py, src/event.py and src/loaders.py and left me a handoff summary. Here are the repo and HW1-object-system-impl.pdf. Could you map out my part of the assignment: what Game and the leaderboard need to do, the game flow rules, the end conditions, and the output I must print through src/utilities.py?"
+
+"Create src/leaderboard.py so it fits the code already in the repo. It should rank the players by the leaderboard rules (alive first, then higher Level, then more Health Points, then name in ascending order), print the leaderboard with the functions in src/utilities.py, and follow code-writing-conventions.pdf."
+
+"Rework src/game.py so it fits my partner's Player, Event and loaders modules according to the assignment: load the events file and then the players file, print the opening message, run the rounds with the shared cyclic event list and correct turn numbering, check the end conditions after every turn in the required order (Level 10, all players knocked out, 500 turns), print the leaderboard at the end of each round, and print the game-over and winner messages."
+
+"Go over and review the full code and check that everything runs smoothly: run the full game on test/events.json and test/players.json, test edge cases such as all players being knocked out, reaching the 500-turn limit and invalid events and players files, make sure the existing unit tests still pass, and then prepare the submission zip with src/, submitters.json and ai/."
